@@ -59,6 +59,9 @@ alias lsize="du -ah | head"
 # Work directory
 alias work="cd ~/Desktop/Work/"
 
+# Music Downloader
+alias mp3="sh ~/dotfiles/download-mp3.sh"
+
 # Text Editor
 export EDITOR="nvim"
 export VISUAL="nvim"
